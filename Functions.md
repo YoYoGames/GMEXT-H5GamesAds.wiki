@@ -85,7 +85,7 @@ Asynchronous Social Event
 ```gml
 H5GamesAds_Interstitial("next");
 ```
-  With this function call we are defining the placement of an interstitial ad. The callback event can now be caught using the <span data-highlight-container="true"><span data-highlight="true">, with this example code:
+  With this function call we are defining the placement of an interstitial ad. The callback event can now be caught using the [Social Async Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm), with this example code:
 
 ```gml
 switch(async_load[?"type"])
@@ -163,7 +163,7 @@ Asynchronous Social Event
 ```gml
 H5GamesAds_RewardVideo();
 ```
-  With this function call we are defining the placement of a reward video ad. The callback event can now be caught using the <span data-highlight-container="true"><span data-highlight="true">, with this example code:
+  With this function call we are defining the placement of a reward video ad. The callback event can now be caught using the [Social Async Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm), with this example code:
 
 ```gml
 switch(async_load[?"type"])
