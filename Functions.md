@@ -4,9 +4,7 @@
 
 # <a name="H5GamesAds_Interstitial">H5GamesAds_Interstitial
 
-This function defines a placement where an ad could show — an opportunity to show an ad.
-
-You call this function with a "game state" when your game goes into that state, or at any moment when you would like an ad to appear. You may have to make repeated calls as one call may not guarantee an ad showing up.
+This function defines a placement where an ad could show — an opportunity to show an ad. You call this function with a "game state" when your game goes into that state.
 
 Whether an ad actually shows will depend on a number of things, including:
 
@@ -119,9 +117,7 @@ switch(async_load[?"type"])
 
 # <a name="H5GamesAds_RewardVideo">H5GamesAds_RewardVideo
 
-This function defines a reward video placement, for requesting and displaying a reward ad.
-
-You call this function when you would like a reward ad to appear. You may have to make repeated calls as one call may not guarantee an ad showing up.
+This function defines a reward video placement, for requesting and displaying a reward ad. You call this function when you would like a reward ad to appear.
 
 > **:information_source: NOTE**
 >
