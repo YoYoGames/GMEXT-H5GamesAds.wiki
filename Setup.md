@@ -5,16 +5,16 @@
 # <a name="Setup">Setup
 
 1. Select HTML5 export<br>
-      ![](images/SelectHTML5.PNG)
+      ![](images/SelectHTML5.png)
 
 2. Build your project from within the IDE.<br>
       ![](images/Build.png)
 
 3. Click the `Package as Zip` option and select an exporting path.<br>
-      ![](images/BuildOption.PNG)
+      ![](images/BuildOption.png)
 
 4. Locate the exported zip file, unpack it and move the `index.html` to file to the included files of your project.<br>
-      ![](images/searchTheIndex.PNG)
+      ![](images/searchTheIndex.png)
 
 5. Open the index and paste the following code between `</head>` and `<body>`:
 
@@ -38,7 +38,7 @@
 > Replace &quot;APPID&quot; with your actual application ID.
 
 6. Go to `Game Options -> Platform Settings -> HTML5 -> Advanced` and select the new index.html:<br>
-      ![](images/SelectTheIndexInGM.PNG)
+      ![](images/SelectTheIndexInGM.png)
 
 7. Your project is now ready to use the H5 Game Ads extension.
 
