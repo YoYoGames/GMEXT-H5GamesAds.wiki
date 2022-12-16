@@ -1,3 +1,3 @@
-* ### [H5 Games Ads](Home)
-* ### [Setup](Setup)
-* ### [Functions](Functions)
+* ### [H5 Games Ads](wiki/Home)
+* ### [Setup](wiki/Setup)
+* ### [Functions](wiki/Functions)

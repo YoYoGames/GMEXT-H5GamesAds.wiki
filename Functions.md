@@ -4,7 +4,9 @@
 
 # <a name="H5GamesAds_Interstitial">H5GamesAds_Interstitial
 
-  This function defines a placement where an ad could show—an opportunity to show an ad. Whether an ad actually shows will depend on a number of things, including:
+This function defines a placement where an ad could show — an opportunity to show an ad. You call this function with a "game state" when your game goes into that state.
+
+Whether an ad actually shows will depend on a number of things, including:
 
 * The type of ad placement that you declared
       <ul>
@@ -85,7 +87,7 @@ Asynchronous Social Event
 ```gml
 H5GamesAds_Interstitial("next");
 ```
-  With this function call we are defining the placement of an interstitial ad. The callback event can now be caught using the <span data-highlight-container="true"><span data-highlight="true">, with this example code:
+  With this function call we are defining the placement of an interstitial ad. The callback event can now be caught using the [Social Async Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm), with this example code:
 
 ```gml
 switch(async_load[?"type"])
@@ -115,7 +117,7 @@ switch(async_load[?"type"])
 
 # <a name="H5GamesAds_RewardVideo">H5GamesAds_RewardVideo
 
-  This function defines a reward video placement, for requesting and displaying a reward ad.
+This function defines a reward video placement, for requesting and displaying a reward ad. You call this function when you would like a reward ad to appear.
 
 > **:information_source: NOTE**
 >
@@ -163,7 +165,7 @@ Asynchronous Social Event
 ```gml
 H5GamesAds_RewardVideo();
 ```
-  With this function call we are defining the placement of a reward video ad. The callback event can now be caught using the <span data-highlight-container="true"><span data-highlight="true">, with this example code:
+  With this function call we are defining the placement of a reward video ad. The callback event can now be caught using the [Social Async Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm), with this example code:
 
 ```gml
 switch(async_load[?"type"])

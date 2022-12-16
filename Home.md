@@ -34,6 +34,9 @@
 * [H5GamesAds_RewardVideo](Functions#H5GamesAds_RewardVideo)
 * [H5GamesAds_Sound](Functions#H5GamesAds_Sound)
 
+For interstitials, call H5GamesAds_Interstitial() and tell it the current state of your game. Based on that state, it will decide whether an ad needs to be shown.
+
+For reward ads, call H5GamesAds_RewardVideo() when you want a reward ad to be shown. This doesn't guarantee an ad will be shown, as that is decided by the H5 Games Ads system.
 
 <br><br>
 
